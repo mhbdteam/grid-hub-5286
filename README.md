@@ -1,2 +1,3 @@
 # grid-hub-5286
-Automated task runner utilities
+
+Lightweight task runner utilities.
